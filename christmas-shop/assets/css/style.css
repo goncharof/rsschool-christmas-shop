@@ -17,7 +17,7 @@ header {
 }
 
 nav {
-  padding: 1em;
+  padding: 12px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -28,7 +28,7 @@ nav {
 nav .logo {
   font-size: 24px;
   font-weight: bold;
-  margin-right: 20px;
+  cursor: pointer;
 }
 
 nav .logo img {
@@ -43,8 +43,17 @@ nav ul {
   display: flex;
 }
 
-nav ul li {
+nav ul li a {
   padding: 12px 20px;
+  border-radius: 12px;
+  transition-property: background-color, color;
+  transition-duration: .4s;
+  transition-timing-function: ease;
+}
+
+nav ul li a:hover {
+  background-color: #FF46461A;
+  color: #FF4646;
 }
 
 nav a {
