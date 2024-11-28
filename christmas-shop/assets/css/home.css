@@ -1,0 +1,34 @@
+section {
+  background-color: #FF4646;
+}
+.section-hero {
+  display: flex;
+  justify-content: space-around;
+  background-image: url(../img/bg-ball.png), url(../img/bg-snow.png);
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat;
+  border-radius: 20px 20px 0 0;
+  color: #FFFFFF;
+}
+.section-hero-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  max-width: 426px;
+  padding: 60px 0;
+  gap: 12px;
+  align-items: center;
+  text-align: center;
+}
+
+.section-hero-content .caption {
+  margin: 0;
+}
+
+.section-hero button {
+  padding: 32px 20px;
+  border-radius: 20px;
+  background-color: #181C29;
+  color: #FFFFFF;
+}
