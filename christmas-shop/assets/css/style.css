@@ -66,10 +66,13 @@ nav a {
 }
 
 footer {
-  max-width: 1276px;
-  gap: 60px;
+  padding: 60px 8px;
+}
+
+.footer-conteiner {
   display: flex;
-  flex-direction: column;
+  flex-flow: column;
+  gap: 60px;
 }
 
 .footer-actions {

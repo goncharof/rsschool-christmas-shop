@@ -15,24 +15,27 @@ h2 {
   letter-spacing: .16em;
   text-transform: uppercase;
   font-family: Montserrat;
+  margin: 0;
 }
 
 h3 {
   font-size: 16px;
   font-weight: 600;
   line-height: 152%;
-  letter-spacing: .8em;
+  letter-spacing: .08em;
   text-transform: uppercase;
   font-family: Montserrat;
+  margin: 0;
 }
 
 h4 {
   font-size: 12px;
   font-weight: 600;
   line-height: 130%;
-  letter-spacing: .5em;
+  letter-spacing: .05em;
   text-transform: uppercase;
   font-family: Montserrat;
+  margin: 0;
 }
 
 p {
@@ -40,6 +43,7 @@ p {
   font-weight: 400;
   line-height: 148%;
   font-family: Montserrat;
+  margin: 0;
 }
 
 .action-large {
