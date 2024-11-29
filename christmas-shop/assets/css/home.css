@@ -1,6 +1,7 @@
 section {
   background-color: #FF4646;
   padding: 60px 8px;
+  overflow-x: hidden;
 }
 .section-hero {
   display: flex;
@@ -41,7 +42,7 @@ section {
   white-space: nowrap;
 }
 
-.section-about {
+.section-about, .section-slider {
   background-image: url(../img/bg-snow.png);
   background-size: cover;
   background-position: center;
@@ -81,4 +82,65 @@ section {
   display: flex;
   gap: 20px;
   flex-direction: column;
+}
+
+.section-slider-content {
+  display: flex;
+  gap: 20px;
+  max-width: 1276px;
+  margin: auto;
+  flex-direction: column;
+}
+
+.section-slider-content-caption {
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.slider-controls {
+  display: flex;
+  gap: 20px;
+  justify-content: right;
+  width: 100%;
+}
+
+.slider-controls button {
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 20px;
+  border: 1px solid rgb(255, 255, 255);
+  background-color: transparent;
+  transition: background-color .4s ease;
+}
+
+.slider-controls button[disabled] {
+  cursor: not-allowed;
+}
+
+.slider-controls button:hover:not([disabled]) {
+  background-color: #FFFFFF
+}
+
+.slider-controls button:hover:not([disabled]) path {
+  stroke: #FF4646;
+}
+
+.slider {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.slider-image {
+  height: 200px;
+}
+
+.slider-image img {
+  border-radius: 20px;
+  width: 200px;
+  height: 200px;
 }

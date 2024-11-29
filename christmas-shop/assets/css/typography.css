@@ -76,4 +76,6 @@ p {
   font-family: Montserrat;
   font-size: 80px;
   font-weight: 600;
+  text-transform: uppercase;
+  color: #FFFFFF;
 }
