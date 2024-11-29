@@ -29,7 +29,7 @@ section {
   margin: 0;
 }
 
-.section-hero button {
+.section-button {
   padding: 20px 32px;
   border-radius: 20px;
   background-color: #181C29;
@@ -37,6 +37,7 @@ section {
   border: none;
   border-radius: 20px;
   cursor: pointer;
+  margin: auto;
 }
 
 .section-hero h1 span {
@@ -77,12 +78,13 @@ section {
   border-radius: 20px;
 }
 
-.section-about-content-item-caption {
+.section-box {
   max-width: 426px;
   padding: 60px 0;
   display: flex;
   gap: 20px;
   flex-direction: column;
+  margin: auto;
 }
 
 .section-slider-content, .best-gifts-content {
@@ -179,4 +181,49 @@ section {
 
 .best-gifts-card:hover h3 {
   color: #FF4646;
+}
+
+.section-cta {
+  background-image: url(../img/bg-forest.png), url(../img/bg-snow.png);
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat;
+  border-radius: 0 0 20px 20px;
+}
+.cta-content {
+  border-radius: 20px;
+  padding: 60px 0;
+  max-width: 1276px;
+  margin: auto;
+  color: #FFFFFF;
+}
+
+.cta-content .section-box {
+  text-align: center;
+}
+
+.timer-container {
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+}
+
+.timer {
+  padding: 8px 12px 12px 12px;
+  display: flex;
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 20px;
+  align-items: center;
+  margin: auto;
+}
+
+.timer-item {
+  width: 80px;
+}
+
+.separator {
+  width: 1px;
+  height: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  transform: rotate(0deg);
 }
