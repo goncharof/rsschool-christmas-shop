@@ -1,6 +1,6 @@
 section {
   background-color: #FF4646;
-  padding: 60px 0;
+  padding: 60px 8px;
 }
 .section-hero {
   display: flex;
@@ -39,4 +39,46 @@ section {
 
 .section-hero h1 span {
   white-space: nowrap;
+}
+
+.section-about {
+  background-image: url(../img/bg-snow.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.section-about-content {
+  max-width: 1276px;
+  border-radius: 20px;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+}
+
+.section-about-content-item {
+  padding: 0 60px;
+}
+
+.section-about-content-item .caption {
+  color: #FF4646;
+}
+
+.section-about-content-image {
+  border-radius: 20px;
+  height: 528px;
+}
+
+.section-about-content-image img {
+  border-radius: 20px;
+}
+
+.section-about-content-item-caption {
+  max-width: 426px;
+  padding: 60px 0;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
 }
