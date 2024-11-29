@@ -157,6 +157,7 @@ section {
   width: 310px;
   height: 342px;
   background-color: #FFFFFF;
+  cursor: pointer;
 }
 
 .best-gifts-card-image img {
@@ -170,4 +171,12 @@ section {
   gap: 8px;
   padding: 20px;
   flex-direction: column;
+}
+
+.best-gifts-card h3 {
+  transition: color .4s ease;
+}
+
+.best-gifts-card:hover h3 {
+  color: #FF4646;
 }
