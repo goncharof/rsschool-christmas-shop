@@ -38,10 +38,17 @@ section {
   border-radius: 20px;
   cursor: pointer;
   margin: auto;
+  transition: background-color .4s ease;
 }
 
-.section-button a {
+.section-button {
   color: #FFFFFF;
+  transition: color .4s ease;
+}
+
+.section-button:hover {
+  background-color: #FFFFFF;
+  color: #181C29;
 }
 
 .section-hero h1 span {
