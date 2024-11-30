@@ -40,6 +40,10 @@ section {
   margin: auto;
 }
 
+.section-button a {
+  color: #FFFFFF;
+}
+
 .section-hero h1 span {
   white-space: nowrap;
 }
