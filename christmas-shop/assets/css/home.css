@@ -1,0 +1,240 @@
+section {
+  background-color: #FF4646;
+  padding: 60px 8px;
+  overflow-x: hidden;
+}
+.section-hero {
+  display: flex;
+  justify-content: space-around;
+  background-image: url(../img/bg-ball.png), url(../img/bg-snow.png);
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat;
+  border-radius: 20px 20px 0 0;
+}
+.section-captions {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  max-width: 426px;
+  padding: 60px 0;
+  gap: 12px;
+  align-items: center;
+  text-align: center;
+  margin: auto;
+  color: #FFFFFF;
+}
+
+.section-hero-content .caption {
+  margin: 0;
+}
+
+.section-button {
+  padding: 20px 32px;
+  border-radius: 20px;
+  background-color: #181C29;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  margin: auto;
+  transition: background-color .4s ease;
+}
+
+.section-button {
+  color: #FFFFFF;
+  transition: color .4s ease;
+}
+
+.section-button:hover {
+  background-color: #FFFFFF;
+  color: #181C29;
+}
+
+.section-hero h1 span {
+  white-space: nowrap;
+}
+
+.section-about, .section-slider, .best-gifts {
+  background-image: url(../img/bg-snow.png);
+  background-size: cover;
+  background-position: center;
+}
+
+.section-about-content {
+  max-width: 1276px;
+  border-radius: 0 20px;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+}
+
+.section-about-content-item {
+  padding: 0 60px;
+}
+
+.section-about-content-item .caption {
+  color: #FF4646;
+}
+
+.section-about-content-image {
+  border-radius: 20px;
+  height: 528px;
+}
+
+.section-about-content-image img {
+  border-radius: 20px;
+}
+
+.section-box {
+  max-width: 426px;
+  padding: 60px 0;
+  display: flex;
+  gap: 20px;
+  flex-direction: column;
+  margin: auto;
+}
+
+.section-slider-content, .best-gifts-content {
+  display: flex;
+  gap: 20px;
+  max-width: 1276px;
+  margin: auto;
+  flex-direction: column;
+}
+
+.section-slider-content-caption {
+  text-align: center;
+  color: #FFFFFF;
+}
+
+.slider-controls {
+  display: flex;
+  gap: 20px;
+  justify-content: right;
+  width: 100%;
+}
+
+.slider-controls button {
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 20px;
+  border: 1px solid rgb(255, 255, 255);
+  background-color: transparent;
+  transition: background-color .4s ease;
+}
+
+.slider-controls button[disabled] {
+  cursor: not-allowed;
+}
+
+.slider-controls button:hover:not([disabled]) {
+  background-color: #FFFFFF
+}
+
+.slider-controls button:hover:not([disabled]) path {
+  stroke: #FF4646;
+}
+
+.slider {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.slider-image {
+  height: 200px;
+}
+
+.slider-image img {
+  border-radius: 20px;
+  width: 200px;
+  height: 200px;
+}
+
+.best-gifts-cards {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+.best-gifts-card {
+  border-radius: 20px;
+  width: 310px;
+  height: 342px;
+  background-color: #FFFFFF;
+  cursor: pointer;
+}
+
+.best-gifts-card-image img {
+  border-radius: 20px;
+  width: 310px;
+  height: 230px;
+}
+
+.best-gifts-card-captions {
+  display: flex;
+  gap: 8px;
+  padding: 20px;
+  flex-direction: column;
+}
+
+.best-gifts-card h3 {
+  transition: color .4s ease;
+}
+
+.best-gifts-card:hover h3 {
+  color: #FF4646;
+}
+
+.section-cta {
+  background-image: url(../img/bg-forest.png), url(../img/bg-snow.png);
+  background-size: cover, cover;
+  background-position: center, center;
+  background-repeat: no-repeat;
+  border-radius: 0 0 20px 20px;
+}
+.cta-content {
+  border-radius: 20px;
+  padding: 60px 0;
+  max-width: 1276px;
+  margin: auto;
+  color: #FFFFFF;
+}
+
+.cta-content .section-box {
+  text-align: center;
+}
+
+.timer-container {
+  display: flex;
+  gap: 8px;
+  flex-direction: column;
+}
+
+.timer {
+  padding: 8px 12px 12px 12px;
+  display: flex;
+  background-color: rgba(255, 255, 255, 0.4);
+  border-radius: 20px;
+  align-items: center;
+  margin: auto;
+}
+
+.timer-item {
+  width: 80px;
+}
+
+.separator {
+  width: 1px;
+  height: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  transform: rotate(0deg);
+}
