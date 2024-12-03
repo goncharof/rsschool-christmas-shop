@@ -37,7 +37,7 @@ section {
   border: none;
   cursor: pointer;
   margin: auto;
-  transition: background-color .5s ease-in-out;
+  transition: background-color .5s ease-in-out, color .5s ease-in-out;
 }
 
 .section-button:hover {
