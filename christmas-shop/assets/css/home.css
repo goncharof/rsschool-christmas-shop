@@ -109,6 +109,12 @@ section {
 .section-slider-content-caption {
   text-align: center;
   color: #FFFFFF;
+  gap: 12px;
+  display: flex;
+  flex-direction: column;
+  max-width: 426px;
+  margin: auto;
+
 }
 
 .slider-controls {
@@ -133,6 +139,7 @@ section {
 
 .slider-controls button[disabled] {
   cursor: not-allowed;
+  border-color: #FFFFFF66;
 }
 
 .slider-controls button:hover:not([disabled]) {
