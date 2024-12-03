@@ -35,15 +35,9 @@ section {
   background-color: #181C29;
   color: #FFFFFF;
   border: none;
-  border-radius: 20px;
   cursor: pointer;
   margin: auto;
-  transition: background-color .4s ease;
-}
-
-.section-button {
-  color: #FFFFFF;
-  transition: color .4s ease;
+  transition: background-color .5s ease-in-out;
 }
 
 .section-button:hover {
