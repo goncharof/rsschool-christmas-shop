@@ -48,7 +48,8 @@ nav ul {
   gap: 8px;
 }
 
-nav ul li a {
+nav ul li a, nav ul li span {
+  display: block;
   padding: 12px 20px;
   border-radius: 12px;
   transition-property: background-color, color;
