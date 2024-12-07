@@ -1,9 +1,23 @@
+/* Desktop */
+@media (min-width: 1200px) {
+  /* styles for large desktop screens */
+}
+
+/* Tablet */
+@media (min-width: 768px) and (max-width: 1023px) {
+  /* styles for medium tablet screens */
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  /* styles for small mobile screens */
+}
+
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  width: 1440px;
   max-width: 1440px;
   margin: auto;
 }
@@ -79,21 +93,29 @@ footer {
   display: flex;
   flex-flow: column;
   gap: 60px;
+  max-width: 1276px;
+  margin: auto;
+}
+
+@media screen and (max-width: 768px) {
+  .footer-actions {
+    flex-flow: column;
+  }
 }
 
 .footer-actions {
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
-  margin: 0 82px;
   gap: 12px;
+  width: 100%;
 }
 
 .footer-action {
  border-radius: 20px; 
  width: 100%;
- gap: 12px;
  background-color: #ECF3F8;
+ align-self: stretch;
 }
 
 .footer-action-content {
