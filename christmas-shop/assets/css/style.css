@@ -187,7 +187,6 @@ footer {
 .footer-socials {
   display: flex;
   align-items: center;
-  margin: 0 82px;
   gap: 12px;
   flex-flow: column;
   justify-content: center;
