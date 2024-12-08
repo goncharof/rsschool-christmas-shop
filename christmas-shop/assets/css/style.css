@@ -26,6 +26,35 @@ header {
   height: 64px;
 }
 
+.burger-menu {
+  width: 40px;
+  height: 40px;
+  gap: 8px;
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.burger-menu.state-close {
+  gap: 0px;
+}
+
+.vector {
+  width: 20px;
+  border: 1px solid #181C29;
+  transform: translate(0, 0) rotate(0);
+  transition: transform 0.5s ease-in-out;
+}
+
+.state-close .vector:nth-child(1) {
+  transform: translate(1px, 1px) rotate(45deg);
+}
+
+.state-close .vector:nth-child(2) {
+  transform: translate(1px, -1px) rotate(-45deg);
+}
+
 .logo {
   width: 141px;
   height: 40px;
@@ -35,11 +64,12 @@ header {
 }
 
 nav {
-  padding: 12px 0;
+  padding: 12px 8px;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin: 0 82px;
+  max-width: 1276px;
+  margin: auto;
   gap: 12px;
 }
 
@@ -83,6 +113,16 @@ nav a {
   display: flex;
   align-items: center;
   justify-content: space-between;
+}
+
+@media screen and (max-width: 768px) {
+  .burger-menu {
+    display: flex;
+  }
+
+  nav ul {
+    display: none;
+  }
 }
 
 footer {
