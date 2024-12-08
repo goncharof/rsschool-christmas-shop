@@ -77,6 +77,9 @@ section {
 .section-about-content-image {
   border-radius: 20px;
   height: 528px;
+  display: flex;
+  justify-content: center;
+  overflow: hidden;
 }
 
 .section-about-content-image img {
