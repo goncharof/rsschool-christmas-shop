@@ -101,9 +101,11 @@ nav ul li a, nav ul li span {
   transition-timing-function: ease;
 }
 
-nav ul li a:hover {
-  background-color: #FF46461A;
-  color: #FF4646;
+@media (hover: hover) {
+  nav ul li a:hover {
+    background-color: #FF46461A;
+    color: #FF4646;
+  }
 }
 
 nav a {
@@ -169,8 +171,10 @@ footer {
   transition: background-color .4s ease, color .4s ease;
 }
 
-.footer-action-content:hover {
-  color: #FF4646;
+@media (hover: hover) {
+  .footer-action-content:hover {
+    color: #FF4646;
+  }
 }
 
 .action-large {
@@ -198,9 +202,11 @@ footer {
 .footer-socials .caption {
   transition: color .4s ease;
 }
-.footer-socials .caption:hover {
-  color: #FF4646;
-}
+@media (hover: hover) {
+  .footer-socials .caption:hover {
+    color: #FF4646;
+  }
+} 
 
 .footer-socials-icons {
   display: flex;
@@ -219,8 +225,10 @@ footer {
   transition: stroke 0.4s ease;
 }
 
-.footer-socials-icon:hover svg path {
-  stroke: #FF4646;
+@media (hover: hover) {
+  .footer-socials-icon:hover svg path {
+    stroke: #FF4646;
+  }
 }
 
 .footer-socials-icon a {

@@ -40,11 +40,27 @@
   cursor: pointer;
 }
 
-.tabs-container li.active, .tabs-container li:hover{
+@media screen and (max-width: 425px) {
+  .tabs-container {
+    gap: 0;
+  }
+  .tabs-container li {
+    padding: 12px 8px;
+  }
+}
+
+.tabs-container li.active {
   background-color: rgba(255, 255, 255, 0.2);
 }
+
+@media (hover: hover) {
+  .tabs-container li:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+  }
+}
+
 .tabs-container li.active {
-  cursor: default;
+  pointer-events: none;
 }
 
 .best-gifts-cards {
