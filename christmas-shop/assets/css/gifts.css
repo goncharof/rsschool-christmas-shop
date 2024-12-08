@@ -38,6 +38,9 @@
   padding: 12px 20px;
   transition: background-color .4s ease;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  text-align: center;
 }
 
 @media screen and (max-width: 425px) {
@@ -51,16 +54,13 @@
 
 .tabs-container li.active {
   background-color: rgba(255, 255, 255, 0.2);
+  pointer-events: none;
 }
 
 @media (hover: hover) {
   .tabs-container li:hover {
     background-color: rgba(255, 255, 255, 0.2);
   }
-}
-
-.tabs-container li.active {
-  pointer-events: none;
 }
 
 .best-gifts-cards {
