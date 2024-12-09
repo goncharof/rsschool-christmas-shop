@@ -40,9 +40,11 @@ section {
   transition: background-color .5s ease-in-out, color .5s ease-in-out;
 }
 
-.section-button:hover {
-  background-color: #FFFFFF;
-  color: #181C29;
+@media (hover: hover) {
+  .section-button:hover {
+    background-color: #FFFFFF;
+    color: #181C29;
+  }
 }
 
 .section-hero h1 span {
@@ -79,6 +81,12 @@ section {
 
 .section-about-content-item {
   padding: 0 60px;
+}
+
+@media screen and (max-width: 425px) {
+  .section-about-content-item {
+    padding: 0 20px;
+  }
 }
 
 .section-about-content-item .caption {
@@ -151,12 +159,13 @@ section {
   border-color: #FFFFFF66;
 }
 
-.slider-controls button:hover:not([disabled]) {
-  background-color: #FFFFFF
-}
-
-.slider-controls button:hover:not([disabled]) path {
-  stroke: #FF4646;
+@media (hover: hover) {
+  .slider-controls button:hover:not([disabled]) {
+    background-color: #FFFFFF
+  }
+  .slider-controls button:hover:not([disabled]) path {
+    stroke: #FF4646;
+  }
 }
 
 .slider {
@@ -212,8 +221,10 @@ section {
   transition: color .4s ease;
 }
 
-.best-gifts-card:hover h3 {
-  color: #FF4646;
+@media (hover: hover) {
+  .best-gifts-card:hover h3 {
+    color: #FF4646;
+  }
 }
 
 .section-cta {

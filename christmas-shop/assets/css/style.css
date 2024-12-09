@@ -64,7 +64,7 @@ header {
 }
 
 nav {
-  padding: 12px 8px;
+  padding: 12px 0px;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -92,13 +92,19 @@ nav ul {
   gap: 8px;
 }
 
-nav ul li a, nav ul li span {
+nav ul li a {
   display: block;
   padding: 12px 20px;
   border-radius: 12px;
   transition-property: background-color, color;
   transition-duration: .4s;
   transition-timing-function: ease;
+}
+
+nav ul li a.active {
+  pointer-events: none;
+  color: #FF4646;
+  background-color: #FF46461A;
 }
 
 @media (hover: hover) {
