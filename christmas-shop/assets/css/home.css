@@ -81,6 +81,12 @@ section {
   padding: 0 60px;
 }
 
+@media screen and (max-width: 425px) {
+  .section-about-content-item {
+    padding: 0 20px;
+  }
+}
+
 .section-about-content-item .caption {
   color: #FF4646;
 }
