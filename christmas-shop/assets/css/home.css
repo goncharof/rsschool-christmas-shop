@@ -1,8 +1,5 @@
-main {
-  background-color: #FF4646;
-}
-
 section {
+  background-color: #FF4646;
   padding: 60px 8px;
   overflow-x: hidden;
 }
