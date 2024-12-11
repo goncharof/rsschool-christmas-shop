@@ -24,6 +24,7 @@ body {
 
 header {
   height: 64px;
+  padding: 0 8px;
 }
 
 .burger-menu {
