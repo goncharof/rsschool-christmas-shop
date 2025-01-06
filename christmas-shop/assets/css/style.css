@@ -130,6 +130,7 @@ nav a {
   }
 
   nav ul.action-small {
+    pointer-events: none;
     opacity: 0;
     transition: opacity .4s ease;
     position: fixed;
@@ -156,6 +157,7 @@ nav a {
 
   nav ul.active {
     opacity: 1;
+    pointer-events: auto;
   }
 
   body.nav-open {
