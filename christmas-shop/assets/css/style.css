@@ -129,8 +129,37 @@ nav a {
     display: flex;
   }
 
-  nav ul {
-    display: none;
+  nav ul.action-small {
+    opacity: 0;
+    transition: opacity .4s ease;
+    position: fixed;
+    height: 100vh;
+    width: 100%;
+    top: 64px;
+    right: 0;
+    left: 0;
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    justify-content: center;
+    font-family: Montserrat;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 36.48px;
+    letter-spacing: 0.16em;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+  }
+
+  nav ul.active {
+    opacity: 1;
+  }
+
+  body.nav-open {
+    overflow-y: hidden;
   }
 }
 
@@ -161,10 +190,10 @@ footer {
 }
 
 .footer-action {
- border-radius: 20px; 
- width: 100%;
- background-color: #ECF3F8;
- align-self: stretch;
+  border-radius: 20px;
+  width: 100%;
+  background-color: #ECF3F8;
+  align-self: stretch;
 }
 
 .footer-action-content {
@@ -209,11 +238,12 @@ footer {
 .footer-socials .caption {
   transition: color .4s ease;
 }
+
 @media (hover: hover) {
   .footer-socials .caption:hover {
     color: #FF4646;
   }
-} 
+}
 
 .footer-socials-icons {
   display: flex;
